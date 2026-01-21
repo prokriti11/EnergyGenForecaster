@@ -87,6 +87,3 @@ flowchart TB
 - Open-Meteo API: used to get the historical irradiation data for the respective city (or county)
 - Nominatim and OpenStreetMap API: used to convert an address to lat and lon
 
-## Contact
-
-If you have any questions or suggestions, please feel free to [contact me on LinkedIn](https://www.linkedin.com/in/o-lucas-lopes).
